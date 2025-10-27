@@ -1,0 +1,182 @@
+================================================================================
+           HƯỚNG DẪN CHẠY CHƯƠNG TRÌNH QUẢN LÝ THƯ VIỆN
+================================================================================
+
+YÊU CẦU HỆ THỐNG
+================================================================================
+✓ Java JDK 17 trở lên
+✓ Hệ điều hành: Windows 10/11, macOS 10.15+, Linux (Ubuntu 20.04+)
+✓ RAM: Tối thiểu 4GB
+✓ Dung lượng trống: 100MB
+
+KIỂM TRA JAVA
+================================================================================
+Mở Terminal/Command Prompt và gõ:
+    java -version
+
+Kết quả mong đợi:
+    java version "17.x.x" hoặc cao hơn
+
+Nếu không có Java, tải từ:
+    https://www.oracle.com/java/technologies/downloads/
+
+CÁC CÁCH CHẠY CHƯƠNG TRÌNH
+================================================================================
+
+CÁCH 1: CHẠY FILE SCRIPT (KHUYẾN NGHỊ - ĐƠN GIẢN NHẤT)
+------------------------------------------------------------------------
+Windows:
+    1. Double-click file: run.bat
+    2. Hoặc mở Command Prompt, gõ: run.bat
+
+Linux/Mac:
+    1. Mở Terminal
+    2. Gõ: chmod +x run.sh
+    3. Gõ: ./run.sh
+
+CÁCH 2: CHẠY FILE JAR
+------------------------------------------------------------------------
+1. Mở Terminal/Command Prompt
+2. Di chuyển đến thư mục chứa file JAR:
+   cd "đường/dẫn/đến/Thuc_Thi"
+
+3. Chạy lệnh:
+   java -jar LibraryManagementSystem.jar
+
+CÁCH 3: BUILD VÀ CHẠY THỦ CÔNG (CHO DEVELOPER)
+------------------------------------------------------------------------
+1. Di chuyển đến thư mục gốc project
+2. Biên dịch:
+   Windows:
+   javac -encoding UTF-8 -d bin -sourcepath src src\**\*.java
+
+   Linux/Mac:
+   javac -encoding UTF-8 -d bin -sourcepath src src/**/*.java
+
+3. Chạy:
+   java -cp bin main.LibraryApp
+
+CẤU TRÚC THƯ MỤC QUAN TRỌNG
+================================================================================
+Thuc_Thi/
+├── LibraryManagementSystem.jar    ← File chương trình
+├── run.bat                         ← Script Windows
+├── run.sh                          ← Script Linux/Mac
+├── data/                           ← Dữ liệu (QUAN TRỌNG!)
+│   ├── books.txt                   ← Dữ liệu sách
+│   ├── readers.txt                 ← Dữ liệu độc giả
+│   └── library_log.txt             ← Log hệ thống
+└── HUONG_DAN_CHAY.txt             ← File này
+
+LƯU Ý QUAN TRỌNG
+================================================================================
+⚠ Đảm bảo thư mục data/ nằm CÙNG CẤP với file thực thi
+⚠ Nếu lần đầu chạy, các file trong data/ sẽ được tạo tự động
+⚠ Không xóa thư mục data/ khi chương trình đang chạy
+⚠ Log được ghi tự động vào data/library_log.txt
+
+SỬ DỤNG CHƯƠNG TRÌNH
+================================================================================
+1. Sau khi chạy, menu console sẽ hiển thị
+2. Nhập số tương ứng với chức năng muốn sử dụng
+3. Làm theo hướng dẫn trên màn hình
+4. Nhớ chọn "Lưu dữ liệu" (menu 9) trước khi thoát
+
+CÁC CHỨC NĂNG CHÍNH
+================================================================================
+1. Thêm sách                    ← Thêm sách mới vào thư viện
+2. Thêm CD                      ← Thêm CD mới
+3. Thêm độc giả                 ← Đăng ký độc giả mới
+4. Hiển thị tất cả tài nguyên   ← Xem danh sách
+5. Tìm kiếm tài nguyên          ← Tìm theo ID hoặc tên
+6. Cho mượn tài nguyên          ← Mượn sách/CD (Decorator Pattern)
+7. Trả tài nguyên               ← Trả sách/CD
+8. Sắp xếp tài nguyên           ← Sắp xếp linh hoạt (Strategy Pattern)
+9. Lưu dữ liệu                  ← Lưu vào file
+0. Thoát                        ← Đóng chương trình
+
+XỬ LÝ SỰ CỐ THƯỜNG GẶP
+================================================================================
+
+LỖI 1: "java is not recognized" hoặc "command not found"
+------------------------------------------------------------------------
+Nguyên nhân: Chưa cài Java hoặc chưa thiết lập PATH
+Giải pháp:
+    1. Cài đặt JDK 17+
+    2. Thiết lập biến môi trường JAVA_HOME và PATH
+    3. Restart Terminal/CMD
+    4. Kiểm tra lại: java -version
+
+LỖI 2: "Could not find or load main class"
+------------------------------------------------------------------------
+Nguyên nhân: File JAR bị lỗi hoặc thiếu manifest
+Giải pháp:
+    1. Tải lại file JAR
+    2. Hoặc compile lại từ source code (xem Cách 3)
+
+LỖI 3: "No such file or directory: data/books.txt"
+------------------------------------------------------------------------
+Nguyên nhân: Thiếu thư mục data
+Giải pháp:
+    1. Tạo thư mục data/ trong cùng thư mục với file thực thi
+    2. Copy các file .txt vào
+    3. Hoặc chạy script (run.bat/run.sh) sẽ tự động tạo
+
+LỖI 4: Lỗi encoding (hiển thị ký tự lỗi tiếng Việt)
+------------------------------------------------------------------------
+Nguyên nhân: Encoding không đúng
+Giải pháp:
+    Chạy với option:
+    java -Dfile.encoding=UTF-8 -jar LibraryManagementSystem.jar
+
+LỖI 5: "UnsupportedClassVersionError"
+------------------------------------------------------------------------
+Nguyên nhân: Java version quá cũ (< 17)
+Giải pháp:
+    Cập nhật Java lên version 17 trở lên
+
+KIỂM TRA LOG
+================================================================================
+Để xem lịch sử hoạt động:
+    1. Mở file: data/library_log.txt
+    2. Bằng Notepad++ (Windows) hoặc Text Editor bất kỳ
+    3. Xem các thao tác đã thực hiện (thêm, mượn, trả, sắp xếp...)
+
+Ví dụ log:
+    [2025-10-27 09:15:00] Cho mượn: Effective Java - Độc giả: Trần Thị Bích Ngọc
+
+BACKUP DỮ LIỆU
+================================================================================
+Để backup dữ liệu:
+    1. Copy toàn bộ thư mục data/
+    2. Lưu vào vị trí an toàn
+    3. Restore khi cần: paste lại thư mục data/
+
+MẸO SỬ DỤNG
+================================================================================
+✓ Luôn lưu dữ liệu (menu 9) sau khi thay đổi quan trọng
+✓ Kiểm tra log thường xuyên để theo dõi hoạt động
+✓ Backup dữ liệu định kỳ
+✓ Không chỉnh sửa trực tiếp file data khi chương trình đang chạy
+
+THIẾT KẾ PATTERNS ÁP DỤNG
+================================================================================
+1. Decorator Pattern  → Chức năng mượn/trả
+2. Singleton Pattern  → Logger (ghi log duy nhất)
+3. Strategy Pattern   → Sắp xếp linh hoạt
+
+LIÊN HỆ HỖ TRỢ
+================================================================================
+Email: [Điền email của bạn]
+GitHub: [Điền link GitHub repository]
+MSSV: [Điền MSSV]
+
+Nếu gặp vấn đề không giải quyết được:
+    1. Kiểm tra lại các yêu cầu hệ thống
+    2. Đọc kỹ phần xử lý sự cố
+    3. Xem tài liệu trong docs/
+    4. Liên hệ qua email
+
+================================================================================
+                    CHÚC BẠN SỬ DỤNG CHƯƠNG TRÌNH HIỆU QUẢ!
+================================================================================

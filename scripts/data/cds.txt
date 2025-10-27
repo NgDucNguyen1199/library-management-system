@@ -1,0 +1,5 @@
+C001;Greatest Hits;2020;Taylor Swift;15
+C002;The Dark Side of the Moon;1973;Pink Floyd;10
+C003;Thriller;1982;Michael Jackson;9
+C004;Back in Black;1980;AC/DC;10
+C005;Sơn Tùng MTP Best;2023;Sơn Tùng MTP;12

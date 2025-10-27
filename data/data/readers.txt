@@ -1,0 +1,6 @@
+R001;Trần Thị Bích Ngọc;123 Lê Lợi, Q1, TP.HCM;0909123456
+R002;Phạm Văn Khoa;56 Ngô Quyền, Đà Nẵng;0939123654
+R003;Lê Minh Trang;99 Trần Hưng Đạo, Hà Nội;0987654321
+R004;Ngô Duy Anh;01 Trần Quang Khải, Huế;0918567234
+R005;Hoàng Thị Mai;234 Nguyễn Huệ, Cần Thơ;0903456789
+R006;Nguyễn Văn B;456 Lý Thường Kiệt, Nha Trang;0912345678

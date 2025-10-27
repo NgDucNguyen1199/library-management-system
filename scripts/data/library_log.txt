@@ -1,0 +1,8 @@
+[2025-10-27 09:00:00] Khởi tạo hệ thống thư viện
+[2025-10-27 09:00:01] Đọc dữ liệu từ file thành công
+[2025-10-27 09:05:00] Thêm tài nguyên: Effective Java
+[2025-10-27 09:10:00] Thêm độc giả: Trần Thị Bích Ngọc
+[2025-10-27 09:15:00] Cho mượn: Effective Java - Độc giả: Trần Thị Bích Ngọc
+[2025-10-27 10:00:00] Đổi chiến lược sắp xếp: Sắp xếp theo tên
+[2025-10-27 10:30:00] Trả tài nguyên: Effective Java
+[2025-10-27 11:00:00] Lưu dữ liệu vào file thành công

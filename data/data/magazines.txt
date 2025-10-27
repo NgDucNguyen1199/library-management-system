@@ -1,0 +1,5 @@
+M001;National Geographic;2024;10;National Geographic Society
+M002;Time Magazine;2024;15;Time USA LLC
+M003;The Economist;2024;20;The Economist Group
+M004;Scientific American;2024;8;Springer Nature
+M005;Forbes Vietnam;2024;12;Forbes Media LLC

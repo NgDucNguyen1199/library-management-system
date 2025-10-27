@@ -1,0 +1,7 @@
+B001;Effective Java;2018;Joshua Bloch;Programming;416
+B002;Design Patterns;1994;Erich Gamma;Software Engineering;395
+B003;Clean Code;2008;Robert C. Martin;Software Engineering;464
+B004;Head First Java;2016;Kathy Sierra;Programming;720
+B005;Sapiens;2019;Yuval Noah Harari;History;512
+B006;Tôi thấy hoa vàng trên cỏ xanh;2015;Nguyễn Nhật Ánh;Literature;210
+B007;Lập trình Java cơ bản;2020;Nguyễn Văn A;Education;380
